@@ -1,2 +1,6 @@
 .env
 data/medical_report.pdf
+notebooks/chroma_db
+notebooks/vector_db
+data/data_science_syllabus.pdf
+data/virat_info.txt

@@ -2,3 +2,5 @@ langchain-text-splitters
 langchain-openai
 langchain-huggingface
 sentence-transformers
+chromadb
+langchain-chroma
